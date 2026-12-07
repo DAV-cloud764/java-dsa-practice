@@ -16,7 +16,7 @@ public class ReverseArray {
         while (left < right){
              int temp = number[left];
              number [left] = number [right];
-             number [right] = number [left];
+             number [right] = temp;
 
              left ++;
              right --;
