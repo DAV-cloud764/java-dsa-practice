@@ -27,6 +27,25 @@ Step-by-step implementation and Big O analysis of core data structures in pure J
   - Forward and backward traversal: O(n).
   - Step-based traversal: O(n).
 
+  **Additional Practice: Array Aggregation**
+
+  - Practice: `ArrayAggregation.java` — Processing student marks to calculate the total, average, maximum, and minimum values.
+  - Sum calculation using an accumulator variable initialized to zero.
+  - Understanding the accumulator pattern and the identity element for addition.
+  - Average calculation using floating-point division and explicit type casting (`double`).
+  - Understanding the difference between integer division and floating-point division.
+  - Finding the maximum value using conditional comparisons.
+  - Finding the minimum value using conditional comparisons.
+  - Initializing maximum and minimum variables using the first array element.
+  - Understanding why printing results after traversal is important.
+
+  **Complexity Analysis:**
+  - Sum calculation: O(n).
+  - Average calculation after calculating the sum: O(1).
+  - Maximum value search: O(n).
+  - Minimum value search: O(n).
+  - Complete implementation using separate traversals: O(n) time and O(1) auxiliary space.
+
 - [ ] **02. Linked Lists** (`src/linkedlists/`) — *In Progress*
 
   **Lesson 1: Node Creation, Connections & Traversal**
