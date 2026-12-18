@@ -10,6 +10,23 @@ Step-by-step implementation and Big O analysis of core data structures in pure J
   - Practice: `DynamicArray.java` — Java ArrayList initialization, safe reverse-index removal in O(n), linear search with `indexOf` in O(n), and O(1) indexed element updates.
   - Practice: `ReverseArray.java` — In-place array reversal using the two-pointer technique in O(n) time and O(1) auxiliary space.
 
+  **Additional Practice: Array Fundamentals & Traversal**
+  - Practice: `ArrayBasics.java` — Array declaration, initialization, indexed access, updating elements, retrieving array length, and basic traversal.
+  - Practice: `ArrayStudentMarks.java` — Applying array operations to a student marks example, including accessing and updating marks and displaying all elements.
+  - Understanding zero-based indexing and valid array boundaries (0 to `length - 1`).
+  - Practicing forward traversal using `i++`.
+  - Practicing backward traversal using `i--`.
+  - Practicing step-based traversal using `i += 2`.
+  - Understanding `for` loop initialization, conditions, and update expressions.
+  - Identifying and preventing `ArrayIndexOutOfBoundsException` and off-by-one errors.
+
+  **Complexity Analysis:**
+  - Indexed element access: O(1).
+  - Indexed element update: O(1).
+  - Array length retrieval: O(1).
+  - Forward and backward traversal: O(n).
+  - Step-based traversal: O(n).
+
 - [ ] **02. Linked Lists** (`src/linkedlists/`) — *In Progress*
 
   **Lesson 1: Node Creation, Connections & Traversal**
