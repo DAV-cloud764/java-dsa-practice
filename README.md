@@ -64,6 +64,22 @@ Step-by-step implementation and Big O analysis of core data structures in pure J
   - Maximum and minimum search: O(n) each when performed separately.
   - Combined single-pass aggregation: O(n) time and O(1) auxiliary space.
 
+  **Additional Practice: Array Insertion**
+
+  - Practice: `ArrayInsertion.java` — Inserting a new element at a specified position in a fixed-capacity array.
+  - Understanding the difference between array capacity and logical size.
+  - Shifting existing elements to the right to create space for a new element.
+  - Using backward traversal (`i--`) to prevent overwriting existing elements.
+  - Inserting elements at a specified index.
+  - Updating the logical size after successful insertion.
+  - Understanding insertion at the beginning, middle, and end of an array.
+
+  **Complexity Analysis:**
+  - Insertion at the beginning: O(n).
+  - Insertion in the middle: O(n).
+  - Insertion at the end: O(1), when unused capacity is available.
+  - Auxiliary space: O(1) when sufficient capacity is available.
+
 - [ ] **02. Linked Lists** (`src/linkedlists/`) — *In Progress*
 
   **Lesson 1: Node Creation, Connections & Traversal**
